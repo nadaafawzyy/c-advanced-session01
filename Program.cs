@@ -1,10 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-internal class Program
-{
-    static void Main()
-    {
+
         // Q1: What is a generic class? Why use generics?
         // A generic class is a class that works with different data types using <T>.
         // Generics provide code reusability, type safety, and reduce code duplication.
@@ -290,5 +287,3 @@ class Cache<TKey, TValue> where TKey : notnull
         }
 
         return true;
-    }
-}
